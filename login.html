@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>UrOrder - Login</title>
+    <link rel="stylesheet" href="indec.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <h1><a href="index.html">UrOrder</a></h1>
+        <p>Good Food. Great Mood.</p>
+    </div>
+
+    <div class="container">
+
+        <h2>Welcome Back!</h2>
+        <p>Login to order your favourite food.</p>
+
+        <form>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p class="signup">
+            Don't have an account?
+            <a href="#signup">Sign Up</a>
+        </p>
+
+        <hr>
+
+        <div id="signup">
+
+            <h2>Create Account</h2>
+
+            <form>
+
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" placeholder="Create password" required>
+
+                <button type="submit">Sign Up</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>© 2026 UrOrder | Made with ❤️</p>
+    </div>
+
+    <script>
+        document.querySelectorAll("form").forEach((form) => {
+            form.addEventListener("submit", (event) => {
+                event.preventDefault();
+                window.location.href = "restaurants.html";
+            });
+        });
+    </script>
+
+</body>
+
+</html>

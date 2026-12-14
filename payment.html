@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>UrOrder - Payment</title>
+	<link rel="stylesheet" href="payment.css">
+</head>
+
+<body>
+	<header class="header">
+		<h1><a href="index.html">UrOrder</a></h1>
+		<p>Checkout</p>
+		<nav>
+			<a href="cart.html">Cart</a>
+			<a href="restaurants.html">Restaurants</a>
+			<a href="index.html">Home</a>
+		</nav>
+	</header>
+
+	<main class="payment-container">
+		<h2>Complete Your Order</h2>
+		<p>Choose your preferred payment method</p>
+
+		<div class="payment-option">
+			<input type="radio" name="payment" id="upi" value="UPI" checked>
+			<label for="upi">UPI Payment</label>
+			<p>Pay using your UPI ID</p>
+		</div>
+
+		<div id="upiDetails">
+			<label for="upiId">Enter your UPI ID:</label>
+			<input type="text" id="upiId" placeholder="example@upi">
+		</div>
+
+		<div class="payment-option">
+			<input type="radio" name="payment" id="cod" value="Cash on Delivery">
+			<label for="cod">Cash on Delivery</label>
+			<p>Pay when your food is delivered</p>
+		</div>
+
+		<h3>Total Amount: ₹<span id="totalAmount">0</span></h3>
+
+		<button type="button" onclick="placeOrder()">Place Order</button>
+		<p id="message" aria-live="polite"></p>
+	</main>
+
+	<footer class="footer">
+		<p>© 2026 UrOrder | Made with care</p>
+	</footer>
+
+	<script src="payment.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+
+body {
+    background-color: #fff2eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header */
+
+.header {
+    background-color: #c2185b;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header h1 a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.header p {
+    color: #ffe0c2;
+}
+
+
+/* Welcome Section */
+
+.welcome {
+    text-align: center;
+    padding: 30px;
+}
+
+.welcome h2 {
+    color: #c2185b;
+    font-size: 32px;
+}
+
+.welcome p {
+    color: #754b42;
+    font-size: 17px;
+}
+
+
+/* Restaurant Cards */
+
+.restaurants {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+/* Individual Card */
+
+.card {
+    background-color: #fff;
+    width: min(300px, calc(100% - 40px));
+    margin: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    border: 2px solid #f4b184;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+/* Restaurant Image */
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+/* Restaurant Name */
+
+.card h2 {
+    color: #9e174b;
+    font-size: 21px;
+}
+
+
+/* Description */
+
+.card p {
+    color: #754b42;
+    padding: 5px;
+}
+
+
+/* View Menu Button */
+
+.card a {
+    background-color: #ed6a1c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.card a:hover {
+    background-color: #c2185b;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #c2185b;
+    text-align: center;
+    padding: 20px;
+    color: #ffe0c2;
+}
+
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        gap: 6px;
+    }
+}

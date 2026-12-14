@@ -1,0 +1,135 @@
+
+body {
+    background-color: #fff2eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header */
+
+.header {
+    background-color: #c2185b;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header h1 a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.header p {
+    color: #ffe0c2;
+}
+
+.header nav {
+    display: flex;
+    gap: 16px;
+}
+
+.header nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.header nav a:hover {
+    color: #ffc184;
+}
+
+.header nav .cart-link {
+    background-color: #ed6a1c;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.header nav .cart-link:hover {
+    background-color: #a8144f;
+    color: #fff;
+}
+
+/* Welcome Section */
+
+.welcome {
+    text-align: center;
+    padding: 25px;
+}
+
+.welcome h2 {
+    color: #c2185b;
+    font-size: 32px;
+}
+
+.welcome p {
+    color: #754b42;
+}
+
+/* Menu Items */
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background-color: #fff;
+    width: min(280px, calc(100% - 40px));
+    margin: 15px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #f4b184;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #9e174b;
+}
+
+.card p {
+    color: #ed6a1c;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Add to Cart Button */
+
+.card button {
+    background-color: #ed6a1c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #c2185b;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #c2185b;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    color: #ffe0c2;
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
